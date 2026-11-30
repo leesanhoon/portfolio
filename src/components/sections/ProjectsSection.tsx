@@ -1,13 +1,46 @@
 
 import {
     ArrowUpRight,
+    BookOpen,
     BriefcaseBusiness,
     Code2,
+    Crosshair,
     Gamepad2,
     ServerCog,
+    ShoppingBag,
 } from "lucide-react";
 
 const projects = [
+    {
+        title: "Xachtay24h — Automated E-commerce Pipeline",
+        type: "Personal business",
+        href: "https://xachtay24h.com",
+        icon: ShoppingBag,
+        summary:
+            "Watch store website and Facebook fanpage run by an automated pipeline: products are collected from a Zalo supplier group, images cleaned and scored, then published to the website and fanpage on a schedule.",
+        result: "Runs unattended several times a day: catalogue sync, scheduled posts, auto-generated reels and auto-replies to price questions.",
+        tags: ["Python", "Playwright", "OpenCV", "Facebook Graph API", "GitHub Pages"],
+    },
+    {
+        title: ".NET Knowledge Base",
+        type: "Technical writing",
+        href: "https://senior.tanninh.id.vn",
+        icon: BookOpen,
+        summary:
+            "Structured notes on .NET internals, ASP.NET Core, EF Core, SQL Server, system design and architecture, organised as short lessons with quizzes.",
+        result: "Covers CLR and memory, async, DI, EF Core performance, DDD/CQRS, messaging patterns, testing and CI/CD.",
+        tags: [".NET", "C#", "SQL Server", "VitePress"],
+    },
+    {
+        title: "Đảo Sinh Tồn — Browser Survival Shooter",
+        type: "Personal project",
+        href: "https://sinhton.tanninh.id.vn",
+        icon: Crosshair,
+        summary:
+            "A first-person survival shooter inspired by battle-royale games, playable directly in the browser.",
+        result: "Built with three.js using an AI-agent game workflow: brief, playable prototype, automated browser checks.",
+        tags: ["three.js", "JavaScript", "AI agents"],
+    },
     {
         title: "PUBG Mortar Training Tool",
         type: "Personal project",
