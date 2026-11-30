@@ -12,14 +12,14 @@ import {
 
 const projects = [
     {
-        title: "Xachtay24h — Automated E-commerce Pipeline",
+        title: "Xachtay24h — Online Watch Store",
         type: "Personal business",
         href: "https://xachtay24h.com",
         icon: ShoppingBag,
         summary:
-            "Watch store website and Facebook fanpage run by an automated pipeline: products are collected from a Zalo supplier group, images cleaned and scored, then published to the website and fanpage on a schedule.",
-        result: "Runs unattended several times a day: catalogue sync, scheduled posts, auto-generated reels and auto-replies to price questions.",
-        tags: ["Python", "Playwright", "OpenCV", "Facebook Graph API", "GitHub Pages"],
+            "Online watch store with its product catalogue and social media content kept up to date automatically.",
+        result: "Designed, built and operated end to end as a personal business.",
+        tags: ["Python", "Automation", "E-commerce"],
     },
     {
         title: ".NET Knowledge Base",
